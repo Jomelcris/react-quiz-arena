@@ -17,12 +17,9 @@ function PlayerCard() {
   const [badges, setBadges] = useState([])
 
 
-
-  function giveBonus() {
-    for (let i = 0; i < 5; i++) {
-      setXp(xp + 1)
-    }
-  }
+function giveBonus() {
+  setXp((prevXp) => prevXp + 5)
+}
 
   function addBadge() {
     badges.push('Badge ' + (badges.length + 1))
@@ -37,7 +34,7 @@ function PlayerCard() {
       <p className="mb-2 text-sm font-bold uppercase tracking-wide text-amber-800">
         Bug hunt · Player card
       </p>
-      <NameField />
+    <NameField name={name} setName={setName} />
       <p className="mt-3 text-lg">
         <b>{shownName}</b> · {xp} XP
       </p>
