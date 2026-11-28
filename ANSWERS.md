@@ -31,7 +31,7 @@ Actually: The page went blank and the Console showed an error that it cannot des
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
 
-Bug 1:
+Bug 1: The page was blank and the Console showed "Too many re-renders". onClick={giveBonus()} calls the function while the component renders instead of waiting for a click. giveBonus calls setXp, which triggers another render, which calls giveBonus again, in an infinite loop. Fix: pass the function itself, onClick={giveBonus}, not the result of calling it.
 Bug 2:
 Bug 3:
 Bug 4:
