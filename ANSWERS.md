@@ -1,0 +1,30 @@
+# React Quiz Arena: Answers
+
+Name: (Basillote, Jomel Cris)
+GitHub username: Jomelcris
+
+## Part B · Predict, then run
+Write each answer BEFORE you run the code. Do not change an answer after you run it:
+a wrong prediction with a correct explanation of what really happened still earns 1 point.
+
+P1: B, because React's StrictMode runs effects twice in development (mount, cleanup, mount again), so the fetch inside useEffect(..., []) fires two times.
+Actually: I saw 2 requests for questions.json in the Network tab.
+P2: B, because the file doesn't exist, so the fetch fails or the response can't be read as JSON. The code jumps to catch, which sets status to 'error', and the page shows "Could not load the questions."
+Actually: The page showed "Could not load the questions." and the Console showed an error.
+P3:
+P4:
+P5:
+P6:
+P7:
+P8:
+P9:
+P10:
+
+## Part C · Bug hunt
+For each bug: what you saw, why it happened, and how you fixed it.
+
+Bug 1:
+Bug 2:
+Bug 3:
+Bug 4:
+Bug 5:
