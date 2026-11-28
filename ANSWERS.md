@@ -13,7 +13,8 @@ P2: B, because the file doesn't exist, so the fetch fails or the response can't 
 Actually: The page showed "Could not load the questions." and the Console showed an error.
 P3: C, because 'strat' is not a case in the reducer, so it falls into the default branch, which throws new Error('Unknown action: strat'). React runs the reducer while rendering, and nothing catches the error, so React unmounts the whole app and the page goes blank with the error in the Console.
 Actually: After clicking Start, the page went blank and the Console showed the error "Unknown action: strat".
-P4:
+Actually: I clicked "A string of HTML". It turned red, "JSX that describes the UI" turned green, the other two faded, and the points stayed at 0 / 120.
+
 P5:
 P6:
 P7:
